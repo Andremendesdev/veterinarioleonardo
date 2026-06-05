@@ -46,7 +46,7 @@ export default function Features() {
         {PARTICLES.map((p, i) => (
           <div
             key={i}
-            className={`${styles.particle} ${i % 2 === 1 ? styles.particleAmber : ''}`}
+            className={`${styles.particle} ${i % 2 === 1 ? styles.particleOrange : ''}`}
             style={{
               left: p.left,
               top: p.top,

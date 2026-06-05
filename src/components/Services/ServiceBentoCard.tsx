@@ -20,7 +20,7 @@ const cardVariants = {
 };
 
 export default function ServiceBentoCard({ service }: ServiceBentoCardProps) {
-  const isAmber = service.accentColor === 'amber';
+  const isOrange = service.accentColor === 'orange-500';
 
   return (
     <motion.article
@@ -46,13 +46,13 @@ export default function ServiceBentoCard({ service }: ServiceBentoCardProps) {
         </motion.div>
 
         {/* Gradient overlay */}
-        <div className={`${styles.cardOverlay} ${isAmber ? styles.cardOverlayAmber : ''}`} aria-hidden="true" />
+        <div className={`${styles.cardOverlay} ${isOrange ? styles.cardOverlayOrange : ''}`} aria-hidden="true" />
       </div>
 
       {/* Badge */}
       {service.badge && (
         <motion.div
-          className={`${styles.cardBadge} ${isAmber ? styles.cardBadgeAmber : ''}`}
+          className={`${styles.cardBadge} ${isOrange ? styles.cardBadgeOrange : ''}`}
           variants={{ hovered: { y: -2, scale: 1.04 } }}
           transition={{ duration: 0.25, ease: 'easeOut' }}
         >
@@ -80,7 +80,7 @@ export default function ServiceBentoCard({ service }: ServiceBentoCardProps) {
 
         {/* Accent line */}
         <motion.div
-          className={`${styles.cardLine} ${isAmber ? styles.cardLineAmber : ''}`}
+          className={`${styles.cardLine} ${isOrange ? styles.cardLineOrange : ''}`}
           variants={{ hovered: { scaleX: 1 } }}
           initial={{ scaleX: 0 }}
           style={{ originX: 0 }}

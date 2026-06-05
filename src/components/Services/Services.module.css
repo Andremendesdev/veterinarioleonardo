@@ -3,7 +3,7 @@
   position: relative;
   overflow: hidden;
   padding: 5rem 1.25rem 6rem;
-  background: linear-gradient(180deg, #F5F0E6 0%, #FAFCF8 22%, #F0F6EA 60%, #EBF2E3 100%);
+  background: linear-gradient(180deg, #F5F0E6 0%, #FAFCF8 22%, #EDF2ED 60%, #E5EBE5 100%);
 }
 
 /* ─── BG Blobs ────────────────────────────────────────────────── */
@@ -27,7 +27,7 @@
   height: 42vw;
   top: -5%;
   right: -14vw;
-  background: radial-gradient(circle, #a3e635 0%, #3f6212 100%);
+  background: radial-gradient(circle, var(--green-600) 0%, var(--green-700) 100%);
   opacity: 0.1;
 }
 
@@ -36,7 +36,7 @@
   height: 34vw;
   bottom: 0%;
   left: -10vw;
-  background: radial-gradient(circle, #fde68a 0%, #b45309 100%);
+  background: radial-gradient(circle, #fed7aa 0%, var(--orange-500) 100%);
   opacity: 0.07;
   animation-delay: -9s;
 }
@@ -46,7 +46,7 @@
   height: 24vw;
   top: 45%;
   left: 40%;
-  background: radial-gradient(circle, #84cc16 0%, #3f6212 100%);
+  background: radial-gradient(circle, var(--green-600) 0%, var(--green-700) 100%);
   opacity: 0.06;
   animation-delay: -4s;
 }
@@ -75,8 +75,8 @@
   padding: 0.35rem 1rem;
   border-radius: 99px;
   background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(63, 98, 18, 0.1);
-  color: var(--amber-700);
+  border: 1px solid rgba(var(--green-rgb), 0.1);
+  color: var(--orange-500);
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -139,7 +139,7 @@
 }
 
 .card:focus-visible {
-  box-shadow: 0 0 0 3px rgba(63, 98, 18, 0.5);
+  box-shadow: 0 0 0 3px rgba(var(--green-rgb), 0.5);
 }
 
 /* ─── Card sizes (mobile = 2-col) ─────────────────────────────── */
@@ -199,7 +199,7 @@
   );
 }
 
-.cardOverlayAmber {
+.cardOverlayOrange {
   background: linear-gradient(
     175deg,
     rgba(20, 10, 4, 0.06) 0%,
@@ -208,7 +208,7 @@
   );
 }
 
-.card:hover .cardOverlayAmber {
+.card:hover .cardOverlayOrange {
   background: linear-gradient(
     175deg,
     rgba(20, 10, 4, 0.08) 0%,
@@ -225,21 +225,21 @@
   z-index: 3;
   padding: 0.28rem 0.7rem;
   border-radius: 99px;
-  background: rgba(63, 98, 18, 0.85);
+  background: rgba(var(--green-rgb), 0.85);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(163, 230, 53, 0.3);
-  color: #ecfccb;
+  border: 1px solid rgba(var(--green-rgb), 0.4);
+  color: #dcfce7;
   font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
-.cardBadgeAmber {
-  background: rgba(120, 53, 15, 0.85);
-  border-color: rgba(251, 191, 36, 0.3);
-  color: #fef3c7;
+.cardBadgeOrange {
+  background: rgba(var(--orange-900-rgb), 0.85);
+  border-color: rgba(var(--orange-rgb), 0.3);
+  color: #ffedd5;
 }
 
 /* ─── Content ─────────────────────────────────────────────────── */
@@ -278,13 +278,13 @@
 .cardLine {
   height: 2px;
   width: 2.5rem;
-  background: linear-gradient(90deg, #a3e635, rgba(163, 230, 53, 0));
+  background: linear-gradient(90deg, var(--green-600), rgba(var(--green-rgb), 0));
   border-radius: 2px;
   margin-top: 0.65rem;
 }
 
-.cardLineAmber {
-  background: linear-gradient(90deg, #fbbf24, rgba(251, 191, 36, 0));
+.cardLineOrange {
+  background: linear-gradient(90deg, var(--orange-500), rgba(var(--orange-rgb), 0));
 }
 
 /* ─── Desktop ─────────────────────────────────────────────────── */

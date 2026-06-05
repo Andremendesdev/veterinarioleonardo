@@ -1,5 +1,5 @@
 export const CLINIC = {
-  name: 'Dr. Leonardo Valim',
+  name: 'Clínica Mascote',
   tagline: 'Clínica Veterinária',
   phone: '(11) 99999-9999',
   phoneHref: 'tel:+5511999999999',

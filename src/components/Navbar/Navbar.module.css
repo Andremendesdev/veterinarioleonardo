@@ -9,13 +9,13 @@
   background: rgba(250, 247, 242, 0.45);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(63, 98, 18, 0.06);
+  border-bottom: 1px solid rgba(var(--green-rgb), 0.06);
 }
 
 .navbarScrolled {
   background: rgba(255, 255, 255, 0.72);
-  border-bottom-color: rgba(63, 98, 18, 0.1);
-  box-shadow: 0 4px 30px rgba(63, 98, 18, 0.06);
+  border-bottom-color: rgba(var(--green-rgb), 0.1);
+  box-shadow: 0 4px 30px rgba(var(--green-rgb), 0.06);
 }
 
 .inner {
@@ -75,14 +75,14 @@
   cursor: pointer;
   text-decoration: none;
   transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
-  box-shadow: 0 4px 16px rgba(63, 98, 18, 0.15);
+  box-shadow: 0 4px 16px rgba(var(--green-rgb), 0.15);
   white-space: nowrap;
 }
 
 .cta:hover {
-  background: #365314;
+  background: var(--green-700);
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(63, 98, 18, 0.22);
+  box-shadow: 0 6px 20px rgba(var(--green-rgb), 0.22);
 }
 
 .menuToggle {
@@ -92,8 +92,8 @@
   gap: 5px;
   width: 40px;
   height: 40px;
-  background: rgba(63, 98, 18, 0.05);
-  border: 1px solid rgba(63, 98, 18, 0.08);
+  background: rgba(var(--green-rgb), 0.05);
+  border: 1px solid rgba(var(--green-rgb), 0.08);
   border-radius: 10px;
   cursor: pointer;
   padding: 10px;
@@ -101,7 +101,7 @@
 }
 
 .menuToggle:hover {
-  background: rgba(63, 98, 18, 0.1);
+  background: rgba(var(--green-rgb), 0.1);
 }
 
 .menuBar {
@@ -158,13 +158,13 @@
     background: rgba(255, 255, 255, 0.88);
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
-    border-bottom: 1px solid rgba(63, 98, 18, 0.08);
+    border-bottom: 1px solid rgba(var(--green-rgb), 0.08);
     padding: 1.5rem 1.25rem 2rem;
     transform: translateY(-8px);
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.35s ease, transform 0.35s ease;
-    box-shadow: 0 12px 40px rgba(63, 98, 18, 0.08);
+    box-shadow: 0 12px 40px rgba(var(--green-rgb), 0.08);
   }
 
   .mobileMenuOpen {
@@ -192,7 +192,7 @@
   }
 
   .mobileNavLink:hover {
-    background: rgba(63, 98, 18, 0.05);
+    background: rgba(var(--green-rgb), 0.05);
     color: var(--green-dark);
   }
 
@@ -211,6 +211,6 @@
   }
 
   .mobileCta:hover {
-    background: #365314;
+    background: var(--green-700);
   }
 }

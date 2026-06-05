@@ -38,6 +38,7 @@ const BADGES = [
       </svg>
     ),
     label: 'Atendimento 24 Horas',
+    accent: 'orange',
   },
 ];
 
@@ -131,7 +132,7 @@ export default function CTAFinal() {
           sizes="190px"
           className={styles.petImg}
         />
-        <div className={styles.petPhotoGlowAmber} />
+        <div className={styles.petPhotoGlowOrange} />
       </motion.div>
 
       {/* ── Main content ─────────────────────────────────────────── */}
@@ -148,7 +149,7 @@ export default function CTAFinal() {
             {BADGES.map((b, i) => (
               <motion.span
                 key={b.label}
-                className={styles.badge}
+                className={`${styles.badge} ${'accent' in b && b.accent === 'orange' ? styles.badgeOrange : ''}`}
                 custom={i}
                 variants={badgeVariants}
                 whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}

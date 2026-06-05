@@ -27,10 +27,17 @@ export default function MobileHeroBg() {
   }, []);
 
   return (
-    <div
-      className={styles.mobileBg}
-      data-visible={inHero}
-      aria-hidden="true"
-    />
+    <>
+      <div
+        className={styles.heroBgFundo2}
+        data-visible={inHero}
+        aria-hidden="true"
+      />
+      <div
+        className={styles.mobileBg}
+        data-visible={inHero}
+        aria-hidden="true"
+      />
+    </>
   );
 }

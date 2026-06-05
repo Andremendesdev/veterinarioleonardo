@@ -8,7 +8,7 @@ export const services: Service[] = [
     image: '/images/service_consultas.png',
     imageAlt: 'Veterinário realizando consulta com cão em clínica moderna',
     size: 'wide',
-    accentColor: 'lime',
+    accentColor: 'green-600',
   },
   {
     id: 'vacinacao',
@@ -17,7 +17,7 @@ export const services: Service[] = [
     image: '/images/service_vacinacao.png',
     imageAlt: 'Veterinário aplicando vacina em cão com cuidado',
     size: 'tall',
-    accentColor: 'amber',
+    accentColor: 'orange-500',
   },
   {
     id: 'exames',
@@ -26,7 +26,7 @@ export const services: Service[] = [
     image: '/images/service_exames.png',
     imageAlt: 'Veterinário analisando exames diagnósticos em monitor',
     size: 'square',
-    accentColor: 'lime',
+    accentColor: 'green-600',
   },
   {
     id: 'cirurgias',
@@ -35,7 +35,7 @@ export const services: Service[] = [
     image: '/images/service_cirurgia.png',
     imageAlt: 'Centro cirúrgico veterinário com equipamentos avançados',
     size: 'square',
-    accentColor: 'amber',
+    accentColor: 'orange-500',
   },
   {
     id: 'internacao',
@@ -45,7 +45,7 @@ export const services: Service[] = [
     imageAlt: 'Pet em internação com monitoramento e conforto',
     size: 'square',
     badge: '24h',
-    accentColor: 'lime',
+    accentColor: 'orange-500',
   },
   {
     id: 'emergencia',
@@ -55,6 +55,6 @@ export const services: Service[] = [
     imageAlt: 'Equipe de emergência veterinária 24 horas em atendimento',
     size: 'wide',
     badge: 'Sempre aberto',
-    accentColor: 'amber',
+    accentColor: 'orange-500',
   },
 ];

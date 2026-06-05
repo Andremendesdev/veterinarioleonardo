@@ -1,9 +1,20 @@
 :root {
-  --green-dark: #3f6212;
-  --green-light: #4d7c0f;
-  --amber-700: #b45309;
+  --green-900: #14532d;
+  --green-800: #166534;
+  --green-700: #15803d;
+  --green-600: #16a34a;
+  --green-dark: var(--green-600);
+  --green-light: var(--green-600);
+  --green-rgb: 22, 163, 74;
+  --green-800-rgb: 22, 101, 52;
+  --green-900-rgb: 20, 83, 45;
+  --orange-500: #f97316;
+  --orange-600: #ea580c;
+  --orange-400: #fb923c;
+  --orange-rgb: 249, 115, 22;
+  --orange-900-rgb: 124, 45, 18;
   --brown-sophisticated: #7A5C45;
-  --beige-light: #DFD6C8; /* A balanced mid-tone beige */
+  --beige-light: #DFD6C8;
   --white: #FFFFFF;
   --black: #111111;
   --text-primary: #333333;
@@ -43,11 +54,11 @@ ul {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.6);
-  box-shadow: 0 8px 32px 0 rgba(63, 98, 18, 0.05);
+  box-shadow: 0 8px 32px 0 rgba(var(--green-rgb), 0.05);
 }
 
 .glass-dark {
-  background: rgba(63, 98, 18, 0.85);
+  background: rgba(var(--green-rgb), 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.2);

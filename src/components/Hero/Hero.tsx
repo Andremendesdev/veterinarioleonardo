@@ -38,7 +38,7 @@ export default function Hero() {
       <div className={styles.container}>
         <div className={styles.content}>
 
-          <div className={styles.badge} style={{ animationDelay: '0s' }}>
+          <div className={`${styles.badge} ${styles.badgeOrange}`} style={{ animationDelay: '0s' }}>
             <span className={styles.badgeDot} />
             Atendimento 24h
           </div>
@@ -50,7 +50,7 @@ export default function Hero() {
           </h1>
 
           <p className={styles.description} style={{ animationDelay: '0.26s' }}>
-            Acompanhe a saúde do seu pet com atendimento especializado, tecnologia avançada e suporte sempre que precisar.
+            Atendimento especializado para cães, gatos e animais exóticos com tecnologia moderna e cuidado humanizado.
           </p>
 
           <div className={styles.ctaGroup} style={{ animationDelay: '0.4s' }}>
@@ -72,7 +72,7 @@ export default function Hero() {
                 />
               </svg>
             </button>
-            <a href="#sobre" className={styles.secondaryCta}>Conheça a Clínica</a>
+            <a href="#servicos" className={styles.secondaryCta}>Nossos serviços</a>
           </div>
 
           <div className={styles.socialProof} style={{ animationDelay: '0.55s' }}>

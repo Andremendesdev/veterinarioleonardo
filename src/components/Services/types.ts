@@ -8,5 +8,5 @@ export interface Service {
   imageAlt: string;
   size: BentoSize;
   badge?: string;
-  accentColor?: 'lime' | 'amber';
+  accentColor?: 'green-600' | 'orange-500';
 }

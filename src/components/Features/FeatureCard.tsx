@@ -13,7 +13,7 @@ interface FeatureCardProps {
 export default function FeatureCard({ feature }: FeatureCardProps) {
   return (
     <motion.article
-      className={styles.card}
+      className={`${styles.card} ${feature.id === '24h' ? styles.cardOrange : ''}`}
       variants={{
         hidden: { opacity: 0, y: 28 },
         visible: {
