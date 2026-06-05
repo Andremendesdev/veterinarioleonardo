@@ -1,0 +1,38 @@
+.portrait {
+  width: 100%;
+  height: 100%;
+  background: #FEFEFE;
+  padding: 12px 12px 68px 12px;
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    0 4px 8px rgba(0, 0, 0, 0.05),
+    0 16px 32px rgba(63, 98, 18, 0.08),
+    0 40px 72px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.innerPhoto {
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/vet.png');
+  background-size: cover;
+  background-position: center;
+  border-radius: 3px;
+}
+
+.caption {
+  position: absolute;
+  bottom: 22px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-playfair);
+  font-style: italic;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--amber-700);
+  letter-spacing: 0.01em;
+}

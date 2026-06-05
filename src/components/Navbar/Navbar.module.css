@@ -1,0 +1,216 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 0 2rem;
+  transition: background 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+  background: rgba(250, 247, 242, 0.45);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(63, 98, 18, 0.06);
+}
+
+.navbarScrolled {
+  background: rgba(255, 255, 255, 0.72);
+  border-bottom-color: rgba(63, 98, 18, 0.1);
+  box-shadow: 0 4px 30px rgba(63, 98, 18, 0.06);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  height: 76px;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.navLink {
+  position: relative;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding: 0.25rem 0;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: var(--green-light);
+  border-radius: 2px;
+  transition: width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navLink:hover {
+  color: var(--green-dark);
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.cta {
+  background: var(--green-dark);
+  color: var(--white);
+  padding: 0.65rem 1.5rem;
+  border-radius: 99px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 16px rgba(63, 98, 18, 0.15);
+  white-space: nowrap;
+}
+
+.cta:hover {
+  background: #365314;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(63, 98, 18, 0.22);
+}
+
+.menuToggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  background: rgba(63, 98, 18, 0.05);
+  border: 1px solid rgba(63, 98, 18, 0.08);
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 10px;
+  transition: background 0.3s ease;
+}
+
+.menuToggle:hover {
+  background: rgba(63, 98, 18, 0.1);
+}
+
+.menuBar {
+  display: block;
+  width: 100%;
+  height: 1.5px;
+  background: var(--green-dark);
+  border-radius: 2px;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+  transform-origin: center;
+}
+
+.menuToggleOpen .menuBar:nth-child(1) {
+  transform: translateY(6.5px) rotate(45deg);
+}
+
+.menuToggleOpen .menuBar:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.menuToggleOpen .menuBar:nth-child(3) {
+  transform: translateY(-6.5px) rotate(-45deg);
+}
+
+.mobileMenu {
+  display: none;
+}
+
+@media (max-width: 968px) {
+  .navbar {
+    padding: 0 1.25rem;
+  }
+
+  .inner {
+    height: 68px;
+  }
+
+  .navLinks,
+  .cta {
+    display: none;
+  }
+
+  .menuToggle {
+    display: flex;
+  }
+
+  .mobileMenu {
+    display: block;
+    position: fixed;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-bottom: 1px solid rgba(63, 98, 18, 0.08);
+    padding: 1.5rem 1.25rem 2rem;
+    transform: translateY(-8px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease, transform 0.35s ease;
+    box-shadow: 0 12px 40px rgba(63, 98, 18, 0.08);
+  }
+
+  .mobileMenuOpen {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .mobileNavLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    list-style: none;
+  }
+
+  .mobileNavLink {
+    display: block;
+    padding: 0.85rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+
+  .mobileNavLink:hover {
+    background: rgba(63, 98, 18, 0.05);
+    color: var(--green-dark);
+  }
+
+  .mobileCta {
+    display: block;
+    margin-top: 1rem;
+    text-align: center;
+    background: var(--green-dark);
+    color: var(--white);
+    padding: 0.9rem 1.5rem;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s ease;
+  }
+
+  .mobileCta:hover {
+    background: #365314;
+  }
+}
