@@ -26,6 +26,6 @@ export const NAV_LINKS = [
   { href: '#contato', label: 'Contato' },
 ] as const;
 
-export function getWhatsAppHref(message = CLINIC.whatsappMessage) {
+export function getWhatsAppHref(message: string = CLINIC.whatsappMessage) {
   return `https://wa.me/${CLINIC.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
