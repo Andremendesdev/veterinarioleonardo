@@ -17,12 +17,14 @@ export const CLINIC = {
   mapEmbedUrl:
     'https://maps.google.com/maps?q=Av.+Paulista,+1000,+São+Paulo,+SP&hl=pt-BR&z=15&output=embed',
   mapLink: 'https://maps.google.com/?q=Av.+Paulista,+1000,+São+Paulo,+SP',
+  googleReviewUrl: 'https://maps.google.com/?q=Av.+Paulista,+1000,+São+Paulo,+SP',
 } as const;
 
 export const NAV_LINKS = [
   { href: '#inicio', label: 'Início' },
   { href: '#diferenciais', label: 'Diferenciais' },
   { href: '#servicos', label: 'Serviços' },
+  { href: '#avaliacoes', label: 'Avaliações' },
   { href: '#contato', label: 'Contato' },
 ] as const;
 

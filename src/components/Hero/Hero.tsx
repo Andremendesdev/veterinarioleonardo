@@ -76,15 +76,12 @@ export default function Hero() {
           </div>
 
           <div className={styles.socialProof} style={{ animationDelay: '0.55s' }}>
-            <div className={styles.avatars}>
-              <div className={styles.avatar}>M</div>
-              <div className={styles.avatar}>A</div>
-              <div className={styles.avatar}>R</div>
-            </div>
-            <span className={styles.socialDivider} aria-hidden="true" />
-            <p className={styles.socialText}>
-              Mais de <strong>2.000+</strong> pets felizes
-            </p>
+            <span className={styles.socialBadge}>
+              Mais de <strong>2.000+ </strong> pets felizes
+            </span>
+            <span className={styles.socialBadge}>
+              <strong>+15 </strong> anos de experiência
+            </span>
           </div>
         </div>
 

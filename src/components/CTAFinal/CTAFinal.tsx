@@ -89,6 +89,8 @@ export default function CTAFinal() {
   return (
     <section id="contato" ref={sectionRef} className={styles.section} aria-labelledby="cta-heading">
 
+      <div className={styles.ctaBgFundo2} aria-hidden="true" />
+
       {/* ── Parallax blobs ───────────────────────────────────────── */}
       <div className={styles.blobLayer} aria-hidden="true">
         <motion.div className={`${styles.blob} ${styles.blob1}`} style={{ y: blob1Y }} />
