@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
 
 export const metadata: Metadata = {
-  title: "Dr. Leonardo Valin | Clínica Veterinária Premium",
+  title: "Dra. Letícia Machado | Clínica Veterinária Premium",
   description: "A clínica veterinária mais moderna, confiável e profissional da cidade. Agende uma consulta para o seu pet.",
 };
 
